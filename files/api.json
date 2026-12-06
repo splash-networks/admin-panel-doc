@@ -3580,7 +3580,7 @@
                         ]
                     },
                     "is_password": {
-                        "type": "boolean"
+                        "type": "string"
                     },
                     "password_placeholder": {
                         "type": [
