@@ -81,7 +81,136 @@
                                         "data": {
                                             "type": "array",
                                             "items": {
-                                                "$ref": "#/components/schemas/Customer"
+                                                "type": "object",
+                                                "properties": {
+                                                    "id": {
+                                                        "type": "integer"
+                                                    },
+                                                    "first_name": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "last_name": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "email": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "phone": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "market_opt": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "aruba_site_id": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "created_at": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "format": "date-time"
+                                                    },
+                                                    "updated_at": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "format": "date-time"
+                                                    },
+                                                    "company": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "email_verified": {
+                                                        "type": "boolean"
+                                                    },
+                                                    "team_id": {
+                                                        "type": "integer"
+                                                    },
+                                                    "username": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "requires_plan": {
+                                                        "type": "boolean"
+                                                    },
+                                                    "active_plan": {
+                                                        "type": [
+                                                            "integer",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "plan_expiration_date": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "format": "date-time"
+                                                    },
+                                                    "address": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "email_marketing_synced": {
+                                                        "type": "boolean"
+                                                    },
+                                                    "email_marketing_synced_platform": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "phone_verified": {
+                                                        "type": "boolean"
+                                                    }
+                                                },
+                                                "required": [
+                                                    "id",
+                                                    "first_name",
+                                                    "last_name",
+                                                    "email",
+                                                    "phone",
+                                                    "market_opt",
+                                                    "aruba_site_id",
+                                                    "created_at",
+                                                    "updated_at",
+                                                    "company",
+                                                    "email_verified",
+                                                    "team_id",
+                                                    "username",
+                                                    "requires_plan",
+                                                    "active_plan",
+                                                    "plan_expiration_date",
+                                                    "address",
+                                                    "email_marketing_synced",
+                                                    "email_marketing_synced_platform",
+                                                    "phone_verified"
+                                                ]
                                             }
                                         },
                                         "pagination": {
@@ -482,7 +611,35 @@
                                         "data": {
                                             "type": "array",
                                             "items": {
-                                                "$ref": "#/components/schemas/HardwareType"
+                                                "type": "object",
+                                                "properties": {
+                                                    "id": {
+                                                        "type": "integer"
+                                                    },
+                                                    "name": {
+                                                        "type": "string"
+                                                    },
+                                                    "created_at": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "format": "date-time"
+                                                    },
+                                                    "updated_at": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "format": "date-time"
+                                                    }
+                                                },
+                                                "required": [
+                                                    "id",
+                                                    "name",
+                                                    "created_at",
+                                                    "updated_at"
+                                                ]
                                             }
                                         }
                                     },
@@ -555,7 +712,112 @@
                                         "data": {
                                             "type": "array",
                                             "items": {
-                                                "$ref": "#/components/schemas/Portal"
+                                                "type": "object",
+                                                "properties": {
+                                                    "id": {
+                                                        "type": "integer"
+                                                    },
+                                                    "business_id": {
+                                                        "type": "integer"
+                                                    },
+                                                    "hardware_types_id": {
+                                                        "type": [
+                                                            "integer",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "host_name": {
+                                                        "type": "string"
+                                                    },
+                                                    "site_id": {
+                                                        "type": "string"
+                                                    },
+                                                    "venue_id": {
+                                                        "type": [
+                                                            "integer",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "unifi_controller_id": {
+                                                        "type": [
+                                                            "integer",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "template_id": {
+                                                        "type": "integer"
+                                                    },
+                                                    "created_at": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "format": "date-time"
+                                                    },
+                                                    "updated_at": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "format": "date-time"
+                                                    },
+                                                    "team_id": {
+                                                        "type": "integer"
+                                                    },
+                                                    "ruckus_smartzone_controller_id": {
+                                                        "type": [
+                                                            "integer",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "omada_controller_id": {
+                                                        "type": [
+                                                            "integer",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "secret": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "protocol": {
+                                                        "type": "string"
+                                                    },
+                                                    "is_active": {
+                                                        "type": "boolean"
+                                                    },
+                                                    "sonicwall_mode": {
+                                                        "type": "string"
+                                                    },
+                                                    "sonicwall_hostname": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    }
+                                                },
+                                                "required": [
+                                                    "id",
+                                                    "business_id",
+                                                    "hardware_types_id",
+                                                    "host_name",
+                                                    "site_id",
+                                                    "venue_id",
+                                                    "unifi_controller_id",
+                                                    "template_id",
+                                                    "created_at",
+                                                    "updated_at",
+                                                    "team_id",
+                                                    "ruckus_smartzone_controller_id",
+                                                    "omada_controller_id",
+                                                    "secret",
+                                                    "protocol",
+                                                    "is_active",
+                                                    "sonicwall_mode",
+                                                    "sonicwall_hostname"
+                                                ]
                                             }
                                         },
                                         "pagination": {
@@ -715,7 +977,112 @@
                                             "const": "Portal created successfully"
                                         },
                                         "data": {
-                                            "$ref": "#/components/schemas/Portal"
+                                            "type": "object",
+                                            "properties": {
+                                                "id": {
+                                                    "type": "integer"
+                                                },
+                                                "business_id": {
+                                                    "type": "integer"
+                                                },
+                                                "hardware_types_id": {
+                                                    "type": [
+                                                        "integer",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "host_name": {
+                                                    "type": "string"
+                                                },
+                                                "site_id": {
+                                                    "type": "string"
+                                                },
+                                                "venue_id": {
+                                                    "type": [
+                                                        "integer",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "unifi_controller_id": {
+                                                    "type": [
+                                                        "integer",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "template_id": {
+                                                    "type": "integer"
+                                                },
+                                                "created_at": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ],
+                                                    "format": "date-time"
+                                                },
+                                                "updated_at": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ],
+                                                    "format": "date-time"
+                                                },
+                                                "team_id": {
+                                                    "type": "integer"
+                                                },
+                                                "ruckus_smartzone_controller_id": {
+                                                    "type": [
+                                                        "integer",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "omada_controller_id": {
+                                                    "type": [
+                                                        "integer",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "secret": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "protocol": {
+                                                    "type": "string"
+                                                },
+                                                "is_active": {
+                                                    "type": "boolean"
+                                                },
+                                                "sonicwall_mode": {
+                                                    "type": "string"
+                                                },
+                                                "sonicwall_hostname": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                }
+                                            },
+                                            "required": [
+                                                "id",
+                                                "business_id",
+                                                "hardware_types_id",
+                                                "host_name",
+                                                "site_id",
+                                                "venue_id",
+                                                "unifi_controller_id",
+                                                "template_id",
+                                                "created_at",
+                                                "updated_at",
+                                                "team_id",
+                                                "ruckus_smartzone_controller_id",
+                                                "omada_controller_id",
+                                                "secret",
+                                                "protocol",
+                                                "is_active",
+                                                "sonicwall_mode",
+                                                "sonicwall_hostname"
+                                            ]
                                         }
                                     },
                                     "required": [
@@ -877,7 +1244,46 @@
                                         "data": {
                                             "type": "array",
                                             "items": {
-                                                "$ref": "#/components/schemas/Team"
+                                                "type": "object",
+                                                "properties": {
+                                                    "id": {
+                                                        "type": "integer"
+                                                    },
+                                                    "name": {
+                                                        "type": "string"
+                                                    },
+                                                    "slug": {
+                                                        "type": "string"
+                                                    },
+                                                    "created_at": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "format": "date-time"
+                                                    },
+                                                    "updated_at": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "format": "date-time"
+                                                    },
+                                                    "max_portals": {
+                                                        "type": [
+                                                            "integer",
+                                                            "null"
+                                                        ]
+                                                    }
+                                                },
+                                                "required": [
+                                                    "id",
+                                                    "name",
+                                                    "slug",
+                                                    "created_at",
+                                                    "updated_at",
+                                                    "max_portals"
+                                                ]
                                             }
                                         },
                                         "pagination": {
@@ -1232,7 +1638,46 @@
                                             "const": "Team created successfully"
                                         },
                                         "data": {
-                                            "$ref": "#/components/schemas/Team"
+                                            "type": "object",
+                                            "properties": {
+                                                "id": {
+                                                    "type": "integer"
+                                                },
+                                                "name": {
+                                                    "type": "string"
+                                                },
+                                                "slug": {
+                                                    "type": "string"
+                                                },
+                                                "created_at": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ],
+                                                    "format": "date-time"
+                                                },
+                                                "updated_at": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ],
+                                                    "format": "date-time"
+                                                },
+                                                "max_portals": {
+                                                    "type": [
+                                                        "integer",
+                                                        "null"
+                                                    ]
+                                                }
+                                            },
+                                            "required": [
+                                                "id",
+                                                "name",
+                                                "slug",
+                                                "created_at",
+                                                "updated_at",
+                                                "max_portals"
+                                            ]
                                         }
                                     },
                                     "required": [
@@ -1356,7 +1801,46 @@
                                             "const": "Team updated successfully"
                                         },
                                         "data": {
-                                            "$ref": "#/components/schemas/Team"
+                                            "type": "object",
+                                            "properties": {
+                                                "id": {
+                                                    "type": "integer"
+                                                },
+                                                "name": {
+                                                    "type": "string"
+                                                },
+                                                "slug": {
+                                                    "type": "string"
+                                                },
+                                                "created_at": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ],
+                                                    "format": "date-time"
+                                                },
+                                                "updated_at": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ],
+                                                    "format": "date-time"
+                                                },
+                                                "max_portals": {
+                                                    "type": [
+                                                        "integer",
+                                                        "null"
+                                                    ]
+                                                }
+                                            },
+                                            "required": [
+                                                "id",
+                                                "name",
+                                                "slug",
+                                                "created_at",
+                                                "updated_at",
+                                                "max_portals"
+                                            ]
                                         }
                                     },
                                     "required": [
@@ -1637,7 +2121,39 @@
                                         "data": {
                                             "type": "array",
                                             "items": {
-                                                "$ref": "#/components/schemas/TeamUser"
+                                                "type": "object",
+                                                "properties": {
+                                                    "id": {
+                                                        "type": "integer"
+                                                    },
+                                                    "team_id": {
+                                                        "type": "integer"
+                                                    },
+                                                    "user_id": {
+                                                        "type": "integer"
+                                                    },
+                                                    "created_at": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "format": "date-time"
+                                                    },
+                                                    "updated_at": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "format": "date-time"
+                                                    }
+                                                },
+                                                "required": [
+                                                    "id",
+                                                    "team_id",
+                                                    "user_id",
+                                                    "created_at",
+                                                    "updated_at"
+                                                ]
                                             }
                                         },
                                         "pagination": {
@@ -1735,23 +2251,94 @@
                                             "type": "object",
                                             "properties": {
                                                 "team": {
-                                                    "anyOf": [
-                                                        {
-                                                            "$ref": "#/components/schemas/Team"
+                                                    "type": [
+                                                        "object",
+                                                        "null"
+                                                    ],
+                                                    "properties": {
+                                                        "id": {
+                                                            "type": "integer"
                                                         },
-                                                        {
-                                                            "type": "null"
+                                                        "name": {
+                                                            "type": "string"
+                                                        },
+                                                        "slug": {
+                                                            "type": "string"
+                                                        },
+                                                        "created_at": {
+                                                            "type": [
+                                                                "string",
+                                                                "null"
+                                                            ],
+                                                            "format": "date-time"
+                                                        },
+                                                        "updated_at": {
+                                                            "type": [
+                                                                "string",
+                                                                "null"
+                                                            ],
+                                                            "format": "date-time"
+                                                        },
+                                                        "max_portals": {
+                                                            "type": [
+                                                                "integer",
+                                                                "null"
+                                                            ]
                                                         }
+                                                    },
+                                                    "required": [
+                                                        "id",
+                                                        "name",
+                                                        "slug",
+                                                        "created_at",
+                                                        "updated_at",
+                                                        "max_portals"
                                                     ]
                                                 },
                                                 "user": {
-                                                    "anyOf": [
-                                                        {
-                                                            "$ref": "#/components/schemas/User"
+                                                    "type": [
+                                                        "object",
+                                                        "null"
+                                                    ],
+                                                    "properties": {
+                                                        "id": {
+                                                            "type": "integer"
                                                         },
-                                                        {
-                                                            "type": "null"
+                                                        "name": {
+                                                            "type": "string"
+                                                        },
+                                                        "email": {
+                                                            "type": "string"
+                                                        },
+                                                        "email_verified_at": {
+                                                            "type": [
+                                                                "string",
+                                                                "null"
+                                                            ],
+                                                            "format": "date-time"
+                                                        },
+                                                        "created_at": {
+                                                            "type": [
+                                                                "string",
+                                                                "null"
+                                                            ],
+                                                            "format": "date-time"
+                                                        },
+                                                        "updated_at": {
+                                                            "type": [
+                                                                "string",
+                                                                "null"
+                                                            ],
+                                                            "format": "date-time"
                                                         }
+                                                    },
+                                                    "required": [
+                                                        "id",
+                                                        "name",
+                                                        "email",
+                                                        "email_verified_at",
+                                                        "created_at",
+                                                        "updated_at"
                                                     ]
                                                 }
                                             },
@@ -1982,7 +2569,434 @@
                                         "data": {
                                             "type": "array",
                                             "items": {
-                                                "$ref": "#/components/schemas/Template"
+                                                "type": "object",
+                                                "properties": {
+                                                    "id": {
+                                                        "type": "integer"
+                                                    },
+                                                    "name": {
+                                                        "type": "string"
+                                                    },
+                                                    "logo": {
+                                                        "type": "string"
+                                                    },
+                                                    "background": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "heading1": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "heading2": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "terms": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "flow": {
+                                                        "$ref": "#/components/schemas/TemplateFlow"
+                                                    },
+                                                    "medium": {
+                                                        "anyOf": [
+                                                            {
+                                                                "$ref": "#/components/schemas/TemplateMedium"
+                                                            },
+                                                            {
+                                                                "type": "null"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "font": {
+                                                        "type": "string"
+                                                    },
+                                                    "created_at": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "format": "date-time"
+                                                    },
+                                                    "updated_at": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "format": "date-time"
+                                                    },
+                                                    "fname_placeholder": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "lname_placeholder": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "email_placeholder": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "btn_color": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "btn_text": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "is_firstName": {
+                                                        "type": "boolean"
+                                                    },
+                                                    "is_lastName": {
+                                                        "type": "boolean"
+                                                    },
+                                                    "is_company": {
+                                                        "type": "integer"
+                                                    },
+                                                    "is_email": {
+                                                        "type": "boolean"
+                                                    },
+                                                    "is_phone": {
+                                                        "type": "boolean"
+                                                    },
+                                                    "company_placeholder": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "is_tos": {
+                                                        "type": "boolean"
+                                                    },
+                                                    "tos": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "team_id": {
+                                                        "type": "integer"
+                                                    },
+                                                    "is_announcement": {
+                                                        "type": "boolean"
+                                                    },
+                                                    "is_image": {
+                                                        "type": "boolean"
+                                                    },
+                                                    "is_video": {
+                                                        "type": "boolean"
+                                                    },
+                                                    "announcement_text": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "image_ad": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "video_ad": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "footer": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "is_marketing": {
+                                                        "type": "boolean"
+                                                    },
+                                                    "marketing_text": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "is_address": {
+                                                        "type": "boolean"
+                                                    },
+                                                    "address_placeholder": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "is_password": {
+                                                        "type": "string"
+                                                    },
+                                                    "password_placeholder": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "template_password": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "text_color": {
+                                                        "type": "string"
+                                                    },
+                                                    "background_mobile": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "design": {
+                                                        "type": "string"
+                                                    },
+                                                    "image_url": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "survey_id": {
+                                                        "type": [
+                                                            "integer",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "show_when": {
+                                                        "type": "string"
+                                                    },
+                                                    "show_when_after": {
+                                                        "type": "integer"
+                                                    },
+                                                    "logo_size": {
+                                                        "type": "string"
+                                                    },
+                                                    "hyperlink_text_color": {
+                                                        "type": "string"
+                                                    },
+                                                    "use_field_icons": {
+                                                        "type": "boolean"
+                                                    },
+                                                    "force_ad_after_submit": {
+                                                        "type": "boolean"
+                                                    },
+                                                    "fname_hint": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "fname_error": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "lname_hint": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "lname_error": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "email_hint": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "email_error": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "company_hint": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "company_error": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "phone_hint": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "phone_error": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "address_hint": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "address_error": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "password_hint": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "password_error": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "tos_title": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "tos_pre_text": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "username_placeholder": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "payment_password_placeholder": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "tos_mandatory": {
+                                                        "type": "boolean"
+                                                    },
+                                                    "tos_pre_checked": {
+                                                        "type": "boolean"
+                                                    },
+                                                    "is_active": {
+                                                        "type": "boolean"
+                                                    }
+                                                },
+                                                "required": [
+                                                    "id",
+                                                    "name",
+                                                    "logo",
+                                                    "background",
+                                                    "heading1",
+                                                    "heading2",
+                                                    "terms",
+                                                    "flow",
+                                                    "medium",
+                                                    "font",
+                                                    "created_at",
+                                                    "updated_at",
+                                                    "fname_placeholder",
+                                                    "lname_placeholder",
+                                                    "email_placeholder",
+                                                    "btn_color",
+                                                    "btn_text",
+                                                    "is_firstName",
+                                                    "is_lastName",
+                                                    "is_company",
+                                                    "is_email",
+                                                    "is_phone",
+                                                    "company_placeholder",
+                                                    "is_tos",
+                                                    "tos",
+                                                    "team_id",
+                                                    "is_announcement",
+                                                    "is_image",
+                                                    "is_video",
+                                                    "announcement_text",
+                                                    "image_ad",
+                                                    "video_ad",
+                                                    "footer",
+                                                    "is_marketing",
+                                                    "marketing_text",
+                                                    "is_address",
+                                                    "address_placeholder",
+                                                    "is_password",
+                                                    "password_placeholder",
+                                                    "template_password",
+                                                    "text_color",
+                                                    "background_mobile",
+                                                    "design",
+                                                    "image_url",
+                                                    "survey_id",
+                                                    "show_when",
+                                                    "show_when_after",
+                                                    "logo_size",
+                                                    "hyperlink_text_color",
+                                                    "use_field_icons",
+                                                    "force_ad_after_submit",
+                                                    "fname_hint",
+                                                    "fname_error",
+                                                    "lname_hint",
+                                                    "lname_error",
+                                                    "email_hint",
+                                                    "email_error",
+                                                    "company_hint",
+                                                    "company_error",
+                                                    "phone_hint",
+                                                    "phone_error",
+                                                    "address_hint",
+                                                    "address_error",
+                                                    "password_hint",
+                                                    "password_error",
+                                                    "tos_title",
+                                                    "tos_pre_text",
+                                                    "username_placeholder",
+                                                    "payment_password_placeholder",
+                                                    "tos_mandatory",
+                                                    "tos_pre_checked",
+                                                    "is_active"
+                                                ]
                                             }
                                         },
                                         "pagination": {
@@ -2144,7 +3158,434 @@
                                             "const": "Template created successfully"
                                         },
                                         "data": {
-                                            "$ref": "#/components/schemas/Template"
+                                            "type": "object",
+                                            "properties": {
+                                                "id": {
+                                                    "type": "integer"
+                                                },
+                                                "name": {
+                                                    "type": "string"
+                                                },
+                                                "logo": {
+                                                    "type": "string"
+                                                },
+                                                "background": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "heading1": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "heading2": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "terms": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "flow": {
+                                                    "$ref": "#/components/schemas/TemplateFlow"
+                                                },
+                                                "medium": {
+                                                    "anyOf": [
+                                                        {
+                                                            "$ref": "#/components/schemas/TemplateMedium"
+                                                        },
+                                                        {
+                                                            "type": "null"
+                                                        }
+                                                    ]
+                                                },
+                                                "font": {
+                                                    "type": "string"
+                                                },
+                                                "created_at": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ],
+                                                    "format": "date-time"
+                                                },
+                                                "updated_at": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ],
+                                                    "format": "date-time"
+                                                },
+                                                "fname_placeholder": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "lname_placeholder": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "email_placeholder": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "btn_color": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "btn_text": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "is_firstName": {
+                                                    "type": "boolean"
+                                                },
+                                                "is_lastName": {
+                                                    "type": "boolean"
+                                                },
+                                                "is_company": {
+                                                    "type": "integer"
+                                                },
+                                                "is_email": {
+                                                    "type": "boolean"
+                                                },
+                                                "is_phone": {
+                                                    "type": "boolean"
+                                                },
+                                                "company_placeholder": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "is_tos": {
+                                                    "type": "boolean"
+                                                },
+                                                "tos": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "team_id": {
+                                                    "type": "integer"
+                                                },
+                                                "is_announcement": {
+                                                    "type": "boolean"
+                                                },
+                                                "is_image": {
+                                                    "type": "boolean"
+                                                },
+                                                "is_video": {
+                                                    "type": "boolean"
+                                                },
+                                                "announcement_text": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "image_ad": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "video_ad": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "footer": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "is_marketing": {
+                                                    "type": "boolean"
+                                                },
+                                                "marketing_text": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "is_address": {
+                                                    "type": "boolean"
+                                                },
+                                                "address_placeholder": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "is_password": {
+                                                    "type": "string"
+                                                },
+                                                "password_placeholder": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "template_password": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "text_color": {
+                                                    "type": "string"
+                                                },
+                                                "background_mobile": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "design": {
+                                                    "type": "string"
+                                                },
+                                                "image_url": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "survey_id": {
+                                                    "type": [
+                                                        "integer",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "show_when": {
+                                                    "type": "string"
+                                                },
+                                                "show_when_after": {
+                                                    "type": "integer"
+                                                },
+                                                "logo_size": {
+                                                    "type": "string"
+                                                },
+                                                "hyperlink_text_color": {
+                                                    "type": "string"
+                                                },
+                                                "use_field_icons": {
+                                                    "type": "boolean"
+                                                },
+                                                "force_ad_after_submit": {
+                                                    "type": "boolean"
+                                                },
+                                                "fname_hint": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "fname_error": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "lname_hint": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "lname_error": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "email_hint": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "email_error": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "company_hint": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "company_error": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "phone_hint": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "phone_error": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "address_hint": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "address_error": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "password_hint": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "password_error": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "tos_title": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "tos_pre_text": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "username_placeholder": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "payment_password_placeholder": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "tos_mandatory": {
+                                                    "type": "boolean"
+                                                },
+                                                "tos_pre_checked": {
+                                                    "type": "boolean"
+                                                },
+                                                "is_active": {
+                                                    "type": "boolean"
+                                                }
+                                            },
+                                            "required": [
+                                                "id",
+                                                "name",
+                                                "logo",
+                                                "background",
+                                                "heading1",
+                                                "heading2",
+                                                "terms",
+                                                "flow",
+                                                "medium",
+                                                "font",
+                                                "created_at",
+                                                "updated_at",
+                                                "fname_placeholder",
+                                                "lname_placeholder",
+                                                "email_placeholder",
+                                                "btn_color",
+                                                "btn_text",
+                                                "is_firstName",
+                                                "is_lastName",
+                                                "is_company",
+                                                "is_email",
+                                                "is_phone",
+                                                "company_placeholder",
+                                                "is_tos",
+                                                "tos",
+                                                "team_id",
+                                                "is_announcement",
+                                                "is_image",
+                                                "is_video",
+                                                "announcement_text",
+                                                "image_ad",
+                                                "video_ad",
+                                                "footer",
+                                                "is_marketing",
+                                                "marketing_text",
+                                                "is_address",
+                                                "address_placeholder",
+                                                "is_password",
+                                                "password_placeholder",
+                                                "template_password",
+                                                "text_color",
+                                                "background_mobile",
+                                                "design",
+                                                "image_url",
+                                                "survey_id",
+                                                "show_when",
+                                                "show_when_after",
+                                                "logo_size",
+                                                "hyperlink_text_color",
+                                                "use_field_icons",
+                                                "force_ad_after_submit",
+                                                "fname_hint",
+                                                "fname_error",
+                                                "lname_hint",
+                                                "lname_error",
+                                                "email_hint",
+                                                "email_error",
+                                                "company_hint",
+                                                "company_error",
+                                                "phone_hint",
+                                                "phone_error",
+                                                "address_hint",
+                                                "address_error",
+                                                "password_hint",
+                                                "password_error",
+                                                "tos_title",
+                                                "tos_pre_text",
+                                                "username_placeholder",
+                                                "payment_password_placeholder",
+                                                "tos_mandatory",
+                                                "tos_pre_checked",
+                                                "is_active"
+                                            ]
                                         }
                                     },
                                     "required": [
@@ -2356,7 +3797,47 @@
                                         "data": {
                                             "type": "array",
                                             "items": {
-                                                "$ref": "#/components/schemas/User"
+                                                "type": "object",
+                                                "properties": {
+                                                    "id": {
+                                                        "type": "integer"
+                                                    },
+                                                    "name": {
+                                                        "type": "string"
+                                                    },
+                                                    "email": {
+                                                        "type": "string"
+                                                    },
+                                                    "email_verified_at": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "format": "date-time"
+                                                    },
+                                                    "created_at": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "format": "date-time"
+                                                    },
+                                                    "updated_at": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "format": "date-time"
+                                                    }
+                                                },
+                                                "required": [
+                                                    "id",
+                                                    "name",
+                                                    "email",
+                                                    "email_verified_at",
+                                                    "created_at",
+                                                    "updated_at"
+                                                ]
                                             }
                                         },
                                         "pagination": {
@@ -2465,7 +3946,47 @@
                                             "const": "User created successfully"
                                         },
                                         "data": {
-                                            "$ref": "#/components/schemas/User"
+                                            "type": "object",
+                                            "properties": {
+                                                "id": {
+                                                    "type": "integer"
+                                                },
+                                                "name": {
+                                                    "type": "string"
+                                                },
+                                                "email": {
+                                                    "type": "string"
+                                                },
+                                                "email_verified_at": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ],
+                                                    "format": "date-time"
+                                                },
+                                                "created_at": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ],
+                                                    "format": "date-time"
+                                                },
+                                                "updated_at": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ],
+                                                    "format": "date-time"
+                                                }
+                                            },
+                                            "required": [
+                                                "id",
+                                                "name",
+                                                "email",
+                                                "email_verified_at",
+                                                "created_at",
+                                                "updated_at"
+                                            ]
                                         }
                                     },
                                     "required": [
@@ -2669,7 +4190,71 @@
                                         "data": {
                                             "type": "array",
                                             "items": {
-                                                "$ref": "#/components/schemas/Venue"
+                                                "type": "object",
+                                                "properties": {
+                                                    "id": {
+                                                        "type": "integer"
+                                                    },
+                                                    "business_id": {
+                                                        "type": "integer"
+                                                    },
+                                                    "address": {
+                                                        "type": "string"
+                                                    },
+                                                    "created_at": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "format": "date-time"
+                                                    },
+                                                    "updated_at": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "format": "date-time"
+                                                    },
+                                                    "frequency": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "emails": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "report_id": {
+                                                        "type": [
+                                                            "integer",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "team_id": {
+                                                        "type": "integer"
+                                                    },
+                                                    "crm_list_id": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ]
+                                                    }
+                                                },
+                                                "required": [
+                                                    "id",
+                                                    "business_id",
+                                                    "address",
+                                                    "created_at",
+                                                    "updated_at",
+                                                    "frequency",
+                                                    "emails",
+                                                    "report_id",
+                                                    "team_id",
+                                                    "crm_list_id"
+                                                ]
                                             }
                                         },
                                         "pagination": {
@@ -2788,7 +4373,77 @@
                                         "data": {
                                             "type": "array",
                                             "items": {
-                                                "$ref": "#/components/schemas/Voucher"
+                                                "type": "object",
+                                                "properties": {
+                                                    "id": {
+                                                        "type": "integer"
+                                                    },
+                                                    "code": {
+                                                        "type": "string"
+                                                    },
+                                                    "customer_id": {
+                                                        "type": [
+                                                            "integer",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "team_id": {
+                                                        "type": [
+                                                            "integer",
+                                                            "null"
+                                                        ]
+                                                    },
+                                                    "created_at": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "format": "date-time"
+                                                    },
+                                                    "updated_at": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "format": "date-time"
+                                                    },
+                                                    "number_of_hours": {
+                                                        "type": "integer"
+                                                    },
+                                                    "upspeed": {
+                                                        "type": "integer"
+                                                    },
+                                                    "downspeed": {
+                                                        "type": "integer"
+                                                    },
+                                                    "volumecap": {
+                                                        "type": "string"
+                                                    },
+                                                    "max_devices": {
+                                                        "type": "integer"
+                                                    },
+                                                    "first_used_at": {
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "format": "date-time"
+                                                    }
+                                                },
+                                                "required": [
+                                                    "id",
+                                                    "code",
+                                                    "customer_id",
+                                                    "team_id",
+                                                    "created_at",
+                                                    "updated_at",
+                                                    "number_of_hours",
+                                                    "upspeed",
+                                                    "downspeed",
+                                                    "volumecap",
+                                                    "max_devices",
+                                                    "first_used_at"
+                                                ]
                                             }
                                         },
                                         "pagination": {
@@ -2917,7 +4572,77 @@
                                             "const": "Voucher created successfully"
                                         },
                                         "data": {
-                                            "$ref": "#/components/schemas/Voucher"
+                                            "type": "object",
+                                            "properties": {
+                                                "id": {
+                                                    "type": "integer"
+                                                },
+                                                "code": {
+                                                    "type": "string"
+                                                },
+                                                "customer_id": {
+                                                    "type": [
+                                                        "integer",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "team_id": {
+                                                    "type": [
+                                                        "integer",
+                                                        "null"
+                                                    ]
+                                                },
+                                                "created_at": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ],
+                                                    "format": "date-time"
+                                                },
+                                                "updated_at": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ],
+                                                    "format": "date-time"
+                                                },
+                                                "number_of_hours": {
+                                                    "type": "integer"
+                                                },
+                                                "upspeed": {
+                                                    "type": "integer"
+                                                },
+                                                "downspeed": {
+                                                    "type": "integer"
+                                                },
+                                                "volumecap": {
+                                                    "type": "string"
+                                                },
+                                                "max_devices": {
+                                                    "type": "integer"
+                                                },
+                                                "first_used_at": {
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ],
+                                                    "format": "date-time"
+                                                }
+                                            },
+                                            "required": [
+                                                "id",
+                                                "code",
+                                                "customer_id",
+                                                "team_id",
+                                                "created_at",
+                                                "updated_at",
+                                                "number_of_hours",
+                                                "upspeed",
+                                                "downspeed",
+                                                "volumecap",
+                                                "max_devices",
+                                                "first_used_at"
+                                            ]
                                         }
                                     },
                                     "required": [
@@ -3073,790 +4798,6 @@
             }
         },
         "schemas": {
-            "Customer": {
-                "type": "object",
-                "properties": {
-                    "id": {
-                        "type": "integer"
-                    },
-                    "first_name": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "last_name": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "email": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "phone": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "market_opt": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "aruba_site_id": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "created_at": {
-                        "type": [
-                            "string",
-                            "null"
-                        ],
-                        "format": "date-time"
-                    },
-                    "updated_at": {
-                        "type": [
-                            "string",
-                            "null"
-                        ],
-                        "format": "date-time"
-                    },
-                    "company": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "email_verified": {
-                        "type": "boolean"
-                    },
-                    "team_id": {
-                        "type": "integer"
-                    },
-                    "username": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "requires_plan": {
-                        "type": "boolean"
-                    },
-                    "active_plan": {
-                        "type": [
-                            "integer",
-                            "null"
-                        ]
-                    },
-                    "plan_expiration_date": {
-                        "type": [
-                            "string",
-                            "null"
-                        ],
-                        "format": "date-time"
-                    },
-                    "address": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "email_marketing_synced": {
-                        "type": "boolean"
-                    },
-                    "email_marketing_synced_platform": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "phone_verified": {
-                        "type": "boolean"
-                    }
-                },
-                "required": [
-                    "id",
-                    "first_name",
-                    "last_name",
-                    "email",
-                    "phone",
-                    "market_opt",
-                    "aruba_site_id",
-                    "created_at",
-                    "updated_at",
-                    "company",
-                    "email_verified",
-                    "team_id",
-                    "username",
-                    "requires_plan",
-                    "active_plan",
-                    "plan_expiration_date",
-                    "address",
-                    "email_marketing_synced",
-                    "email_marketing_synced_platform",
-                    "phone_verified"
-                ],
-                "title": "Customer"
-            },
-            "HardwareType": {
-                "type": "object",
-                "properties": {
-                    "id": {
-                        "type": "integer"
-                    },
-                    "name": {
-                        "type": "string"
-                    },
-                    "created_at": {
-                        "type": [
-                            "string",
-                            "null"
-                        ],
-                        "format": "date-time"
-                    },
-                    "updated_at": {
-                        "type": [
-                            "string",
-                            "null"
-                        ],
-                        "format": "date-time"
-                    }
-                },
-                "required": [
-                    "id",
-                    "name",
-                    "created_at",
-                    "updated_at"
-                ],
-                "title": "HardwareType"
-            },
-            "Portal": {
-                "type": "object",
-                "properties": {
-                    "id": {
-                        "type": "integer"
-                    },
-                    "business_id": {
-                        "type": "integer"
-                    },
-                    "hardware_types_id": {
-                        "type": [
-                            "integer",
-                            "null"
-                        ]
-                    },
-                    "host_name": {
-                        "type": "string"
-                    },
-                    "site_id": {
-                        "type": "string"
-                    },
-                    "venue_id": {
-                        "type": [
-                            "integer",
-                            "null"
-                        ]
-                    },
-                    "unifi_controller_id": {
-                        "type": [
-                            "integer",
-                            "null"
-                        ]
-                    },
-                    "template_id": {
-                        "type": "integer"
-                    },
-                    "created_at": {
-                        "type": [
-                            "string",
-                            "null"
-                        ],
-                        "format": "date-time"
-                    },
-                    "updated_at": {
-                        "type": [
-                            "string",
-                            "null"
-                        ],
-                        "format": "date-time"
-                    },
-                    "team_id": {
-                        "type": "integer"
-                    },
-                    "ruckus_smartzone_controller_id": {
-                        "type": [
-                            "integer",
-                            "null"
-                        ]
-                    },
-                    "omada_controller_id": {
-                        "type": [
-                            "integer",
-                            "null"
-                        ]
-                    },
-                    "secret": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "protocol": {
-                        "type": "string"
-                    },
-                    "is_active": {
-                        "type": "boolean"
-                    },
-                    "sonicwall_mode": {
-                        "type": "string"
-                    },
-                    "sonicwall_hostname": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    }
-                },
-                "required": [
-                    "id",
-                    "business_id",
-                    "hardware_types_id",
-                    "host_name",
-                    "site_id",
-                    "venue_id",
-                    "unifi_controller_id",
-                    "template_id",
-                    "created_at",
-                    "updated_at",
-                    "team_id",
-                    "ruckus_smartzone_controller_id",
-                    "omada_controller_id",
-                    "secret",
-                    "protocol",
-                    "is_active",
-                    "sonicwall_mode",
-                    "sonicwall_hostname"
-                ],
-                "title": "Portal"
-            },
-            "Team": {
-                "type": "object",
-                "properties": {
-                    "id": {
-                        "type": "integer"
-                    },
-                    "name": {
-                        "type": "string"
-                    },
-                    "slug": {
-                        "type": "string"
-                    },
-                    "created_at": {
-                        "type": [
-                            "string",
-                            "null"
-                        ],
-                        "format": "date-time"
-                    },
-                    "updated_at": {
-                        "type": [
-                            "string",
-                            "null"
-                        ],
-                        "format": "date-time"
-                    },
-                    "max_portals": {
-                        "type": [
-                            "integer",
-                            "null"
-                        ]
-                    }
-                },
-                "required": [
-                    "id",
-                    "name",
-                    "slug",
-                    "created_at",
-                    "updated_at",
-                    "max_portals"
-                ],
-                "title": "Team"
-            },
-            "TeamUser": {
-                "type": "object",
-                "properties": {
-                    "id": {
-                        "type": "integer"
-                    },
-                    "team_id": {
-                        "type": "integer"
-                    },
-                    "user_id": {
-                        "type": "integer"
-                    },
-                    "created_at": {
-                        "type": [
-                            "string",
-                            "null"
-                        ],
-                        "format": "date-time"
-                    },
-                    "updated_at": {
-                        "type": [
-                            "string",
-                            "null"
-                        ],
-                        "format": "date-time"
-                    }
-                },
-                "required": [
-                    "id",
-                    "team_id",
-                    "user_id",
-                    "created_at",
-                    "updated_at"
-                ],
-                "title": "TeamUser"
-            },
-            "Template": {
-                "type": "object",
-                "properties": {
-                    "id": {
-                        "type": "integer"
-                    },
-                    "name": {
-                        "type": "string"
-                    },
-                    "logo": {
-                        "type": "string"
-                    },
-                    "background": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "heading1": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "heading2": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "terms": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "flow": {
-                        "$ref": "#/components/schemas/TemplateFlow"
-                    },
-                    "medium": {
-                        "anyOf": [
-                            {
-                                "$ref": "#/components/schemas/TemplateMedium"
-                            },
-                            {
-                                "type": "null"
-                            }
-                        ]
-                    },
-                    "font": {
-                        "type": "string"
-                    },
-                    "created_at": {
-                        "type": [
-                            "string",
-                            "null"
-                        ],
-                        "format": "date-time"
-                    },
-                    "updated_at": {
-                        "type": [
-                            "string",
-                            "null"
-                        ],
-                        "format": "date-time"
-                    },
-                    "fname_placeholder": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "lname_placeholder": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "email_placeholder": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "btn_color": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "btn_text": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "is_firstName": {
-                        "type": "boolean"
-                    },
-                    "is_lastName": {
-                        "type": "boolean"
-                    },
-                    "is_company": {
-                        "type": "integer"
-                    },
-                    "is_email": {
-                        "type": "boolean"
-                    },
-                    "is_phone": {
-                        "type": "boolean"
-                    },
-                    "company_placeholder": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "is_tos": {
-                        "type": "boolean"
-                    },
-                    "tos": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "team_id": {
-                        "type": "integer"
-                    },
-                    "is_announcement": {
-                        "type": "boolean"
-                    },
-                    "is_image": {
-                        "type": "boolean"
-                    },
-                    "is_video": {
-                        "type": "boolean"
-                    },
-                    "announcement_text": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "image_ad": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "video_ad": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "footer": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "is_marketing": {
-                        "type": "boolean"
-                    },
-                    "marketing_text": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "is_address": {
-                        "type": "boolean"
-                    },
-                    "address_placeholder": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "is_password": {
-                        "type": "string"
-                    },
-                    "password_placeholder": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "template_password": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "text_color": {
-                        "type": "string"
-                    },
-                    "background_mobile": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "design": {
-                        "type": "string"
-                    },
-                    "image_url": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "survey_id": {
-                        "type": [
-                            "integer",
-                            "null"
-                        ]
-                    },
-                    "show_when": {
-                        "type": "string"
-                    },
-                    "show_when_after": {
-                        "type": "integer"
-                    },
-                    "logo_size": {
-                        "type": "string"
-                    },
-                    "hyperlink_text_color": {
-                        "type": "string"
-                    },
-                    "use_field_icons": {
-                        "type": "boolean"
-                    },
-                    "force_ad_after_submit": {
-                        "type": "boolean"
-                    },
-                    "fname_hint": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "fname_error": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "lname_hint": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "lname_error": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "email_hint": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "email_error": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "company_hint": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "company_error": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "phone_hint": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "phone_error": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "address_hint": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "address_error": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "password_hint": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "password_error": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "tos_title": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "tos_pre_text": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "username_placeholder": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "payment_password_placeholder": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "tos_mandatory": {
-                        "type": "boolean"
-                    },
-                    "tos_pre_checked": {
-                        "type": "boolean"
-                    },
-                    "is_active": {
-                        "type": "boolean"
-                    }
-                },
-                "required": [
-                    "id",
-                    "name",
-                    "logo",
-                    "background",
-                    "heading1",
-                    "heading2",
-                    "terms",
-                    "flow",
-                    "medium",
-                    "font",
-                    "created_at",
-                    "updated_at",
-                    "fname_placeholder",
-                    "lname_placeholder",
-                    "email_placeholder",
-                    "btn_color",
-                    "btn_text",
-                    "is_firstName",
-                    "is_lastName",
-                    "is_company",
-                    "is_email",
-                    "is_phone",
-                    "company_placeholder",
-                    "is_tos",
-                    "tos",
-                    "team_id",
-                    "is_announcement",
-                    "is_image",
-                    "is_video",
-                    "announcement_text",
-                    "image_ad",
-                    "video_ad",
-                    "footer",
-                    "is_marketing",
-                    "marketing_text",
-                    "is_address",
-                    "address_placeholder",
-                    "is_password",
-                    "password_placeholder",
-                    "template_password",
-                    "text_color",
-                    "background_mobile",
-                    "design",
-                    "image_url",
-                    "survey_id",
-                    "show_when",
-                    "show_when_after",
-                    "logo_size",
-                    "hyperlink_text_color",
-                    "use_field_icons",
-                    "force_ad_after_submit",
-                    "fname_hint",
-                    "fname_error",
-                    "lname_hint",
-                    "lname_error",
-                    "email_hint",
-                    "email_error",
-                    "company_hint",
-                    "company_error",
-                    "phone_hint",
-                    "phone_error",
-                    "address_hint",
-                    "address_error",
-                    "password_hint",
-                    "password_error",
-                    "tos_title",
-                    "tos_pre_text",
-                    "username_placeholder",
-                    "payment_password_placeholder",
-                    "tos_mandatory",
-                    "tos_pre_checked",
-                    "is_active"
-                ],
-                "title": "Template"
-            },
             "TemplateDesign": {
                 "type": "string",
                 "enum": [
@@ -3884,192 +4825,6 @@
                     "email"
                 ],
                 "title": "TemplateMedium"
-            },
-            "User": {
-                "type": "object",
-                "properties": {
-                    "id": {
-                        "type": "integer"
-                    },
-                    "name": {
-                        "type": "string"
-                    },
-                    "email": {
-                        "type": "string"
-                    },
-                    "email_verified_at": {
-                        "type": [
-                            "string",
-                            "null"
-                        ],
-                        "format": "date-time"
-                    },
-                    "created_at": {
-                        "type": [
-                            "string",
-                            "null"
-                        ],
-                        "format": "date-time"
-                    },
-                    "updated_at": {
-                        "type": [
-                            "string",
-                            "null"
-                        ],
-                        "format": "date-time"
-                    }
-                },
-                "required": [
-                    "id",
-                    "name",
-                    "email",
-                    "email_verified_at",
-                    "created_at",
-                    "updated_at"
-                ],
-                "title": "User"
-            },
-            "Venue": {
-                "type": "object",
-                "properties": {
-                    "id": {
-                        "type": "integer"
-                    },
-                    "business_id": {
-                        "type": "integer"
-                    },
-                    "address": {
-                        "type": "string"
-                    },
-                    "created_at": {
-                        "type": [
-                            "string",
-                            "null"
-                        ],
-                        "format": "date-time"
-                    },
-                    "updated_at": {
-                        "type": [
-                            "string",
-                            "null"
-                        ],
-                        "format": "date-time"
-                    },
-                    "frequency": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "emails": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    },
-                    "report_id": {
-                        "type": [
-                            "integer",
-                            "null"
-                        ]
-                    },
-                    "team_id": {
-                        "type": "integer"
-                    },
-                    "crm_list_id": {
-                        "type": [
-                            "string",
-                            "null"
-                        ]
-                    }
-                },
-                "required": [
-                    "id",
-                    "business_id",
-                    "address",
-                    "created_at",
-                    "updated_at",
-                    "frequency",
-                    "emails",
-                    "report_id",
-                    "team_id",
-                    "crm_list_id"
-                ],
-                "title": "Venue"
-            },
-            "Voucher": {
-                "type": "object",
-                "properties": {
-                    "id": {
-                        "type": "integer"
-                    },
-                    "code": {
-                        "type": "string"
-                    },
-                    "customer_id": {
-                        "type": [
-                            "integer",
-                            "null"
-                        ]
-                    },
-                    "team_id": {
-                        "type": [
-                            "integer",
-                            "null"
-                        ]
-                    },
-                    "created_at": {
-                        "type": [
-                            "string",
-                            "null"
-                        ],
-                        "format": "date-time"
-                    },
-                    "updated_at": {
-                        "type": [
-                            "string",
-                            "null"
-                        ],
-                        "format": "date-time"
-                    },
-                    "number_of_hours": {
-                        "type": "integer"
-                    },
-                    "upspeed": {
-                        "type": "integer"
-                    },
-                    "downspeed": {
-                        "type": "integer"
-                    },
-                    "volumecap": {
-                        "type": "string"
-                    },
-                    "max_devices": {
-                        "type": "integer"
-                    },
-                    "first_used_at": {
-                        "type": [
-                            "string",
-                            "null"
-                        ],
-                        "format": "date-time"
-                    }
-                },
-                "required": [
-                    "id",
-                    "code",
-                    "customer_id",
-                    "team_id",
-                    "created_at",
-                    "updated_at",
-                    "number_of_hours",
-                    "upspeed",
-                    "downspeed",
-                    "volumecap",
-                    "max_devices",
-                    "first_used_at"
-                ],
-                "title": "Voucher"
             }
         },
         "responses": {
