@@ -2605,16 +2605,25 @@
                                                         ]
                                                     },
                                                     "flow": {
-                                                        "$ref": "#/components/schemas/TemplateFlow"
+                                                        "type": "string",
+                                                        "enum": [
+                                                            "simple",
+                                                            "otp",
+                                                            "link",
+                                                            "payment",
+                                                            "voucher"
+                                                        ]
                                                     },
                                                     "medium": {
-                                                        "anyOf": [
-                                                            {
-                                                                "$ref": "#/components/schemas/TemplateMedium"
-                                                            },
-                                                            {
-                                                                "type": "null"
-                                                            }
+                                                        "type": [
+                                                            "string",
+                                                            "null"
+                                                        ],
+                                                        "enum": [
+                                                            "none",
+                                                            "sms",
+                                                            "email",
+                                                            null
                                                         ]
                                                     },
                                                     "font": {
@@ -3065,20 +3074,33 @@
                                         "maxLength": 255
                                     },
                                     "flow": {
-                                        "$ref": "#/components/schemas/TemplateFlow"
+                                        "type": "string",
+                                        "enum": [
+                                            "simple",
+                                            "otp",
+                                            "link",
+                                            "payment",
+                                            "voucher"
+                                        ]
                                     },
                                     "medium": {
-                                        "anyOf": [
-                                            {
-                                                "$ref": "#/components/schemas/TemplateMedium"
-                                            },
-                                            {
-                                                "type": "null"
-                                            }
+                                        "type": [
+                                            "string",
+                                            "null"
+                                        ],
+                                        "enum": [
+                                            "none",
+                                            "sms",
+                                            "email",
+                                            null
                                         ]
                                     },
                                     "design": {
-                                        "$ref": "#/components/schemas/TemplateDesign"
+                                        "type": "string",
+                                        "enum": [
+                                            "old",
+                                            "new"
+                                        ]
                                     },
                                     "font": {
                                         "type": "string",
@@ -3194,16 +3216,25 @@
                                                     ]
                                                 },
                                                 "flow": {
-                                                    "$ref": "#/components/schemas/TemplateFlow"
+                                                    "type": "string",
+                                                    "enum": [
+                                                        "simple",
+                                                        "otp",
+                                                        "link",
+                                                        "payment",
+                                                        "voucher"
+                                                    ]
                                                 },
                                                 "medium": {
-                                                    "anyOf": [
-                                                        {
-                                                            "$ref": "#/components/schemas/TemplateMedium"
-                                                        },
-                                                        {
-                                                            "type": "null"
-                                                        }
+                                                    "type": [
+                                                        "string",
+                                                        "null"
+                                                    ],
+                                                    "enum": [
+                                                        "none",
+                                                        "sms",
+                                                        "email",
+                                                        null
                                                     ]
                                                 },
                                                 "font": {
@@ -4795,36 +4826,6 @@
                 "type": "apiKey",
                 "in": "header",
                 "name": "X-API-Key"
-            }
-        },
-        "schemas": {
-            "TemplateDesign": {
-                "type": "string",
-                "enum": [
-                    "old",
-                    "new"
-                ],
-                "title": "TemplateDesign"
-            },
-            "TemplateFlow": {
-                "type": "string",
-                "enum": [
-                    "simple",
-                    "otp",
-                    "link",
-                    "payment",
-                    "voucher"
-                ],
-                "title": "TemplateFlow"
-            },
-            "TemplateMedium": {
-                "type": "string",
-                "enum": [
-                    "none",
-                    "sms",
-                    "email"
-                ],
-                "title": "TemplateMedium"
             }
         },
         "responses": {
