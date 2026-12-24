@@ -40,11 +40,11 @@ In Redirect after Captive Portal you can specify a URL to which the URL will be 
 
 Click OK to save the settings.
 
-Go to User & Authorization > RADIUS Servers and create a new RADIUS server. The IP address and RADIUS secret shared by Splash Networks' support team will be entered here. In **Authentication method** click Specify and select `PAP`.
+Go to User & Authentication > RADIUS Servers and create a new RADIUS server. The IP address and RADIUS secret shared by Splash Networks' support team will be entered here. In **Authentication method** click Specify and select `PAP`.
 
 ![RADIUS authentication method](../assets/images/portals/fortinet/authentication-method.png)
 
-Then go to User & Authorization > User Groups and create a new group. Add the RADIUS server selected in the previous step and click on OK to save it.
+Then go to User & Authentication > User Groups and create a new group. Add the RADIUS server selected in the previous step and click on OK to save it.
 
 Go back to Network > Interface and select the interface on which captive portal is enabled. In User access select `Restricted to Groups` option. In `User groups` add the group that you created in the last step. Click OK to save the settings.
 
