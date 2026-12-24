@@ -1892,8 +1892,9 @@ Duration (seconds) after email verification: when using "Link" type Flow it is t
 <p>If using <code>Payment</code> Flow you need to add <a href="../../walled-garden/">walled garden</a> entries for your payment gateway such as Stripe in a similar way as given above.</p>
 <p>In Redirect after Captive Portal you can specify a URL to which the URL will be redirected after successful portal authorization.</p>
 <p>Click OK to save the settings.</p>
-<p>Go to User &amp; Authentication &gt; RADIUS Servers and create a new RADIUS server. The IP address and RADIUS secret shared by Splash Networks' support team will be entered here. In <strong>Authentication method</strong> click Specify and select <code>PAP</code>.</p>
+<p>Go to User &amp; Authentication &gt; RADIUS Servers and create a new RADIUS server. In <strong>Authentication method</strong> click Specify and select <code>PAP</code>.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/portals/fortinet/authentication-method.png" data-desc-position="bottom"><img alt="RADIUS authentication method" src="../../assets/images/portals/fortinet/authentication-method.png"></a></p>
+<p>The IP address and RADIUS secret shared by Splash Networks' support team will be entered here.</p>
 <p>Then go to User &amp; Authentication &gt; User Groups and create a new group. Add the RADIUS server selected in the previous step and click on OK to save it.</p>
 <p>Go back to Network &gt; Interface and select the interface on which captive portal is enabled. In User access select <code>Restricted to Groups</code> option. In <code>User groups</code> add the group that you created in the last step. Click OK to save the settings.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/images/portals/fortinet/interface-settings-2.png" data-desc-position="bottom"><img alt="Fortigate Interface Settings" src="../../assets/images/portals/fortinet/interface-settings-2.png"></a></p>
